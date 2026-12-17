@@ -1,26 +1,10 @@
-// Problem: Team
+// Problem: 231A - Team
 // Platform: codeforces
-// Contest: 800
+// Contest: Contest-231
 // Rating/Difficulty: 800
-// Language: C++17
+// Language: C++20 (GCC 13-64)
 // Verdict: Accepted
-// URL: 
-// Solved on: 2026-12-17T13:24:22.973Z
+// URL: https://codeforces.com/contest/231/submission/231
+// Solved on: 2026-12-17T13:25:53.143Z
 
-#include <bits/stdc++.h>
-using namespace std;
-
-int main() {
-    // write your code here
-    int n;
-    int ans = 0;
-    cin >> n;
-    while (n--) {
-        int a, b, c;
-        cin >> a >> b >> c;
-        if (a + b + c >= 2) ans++;
-    }
-    cout << ans << "\n";
-    return 0;
-}
-
+// source not captured automatically - open the submission page and copy it manually
